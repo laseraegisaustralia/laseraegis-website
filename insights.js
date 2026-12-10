@@ -75,11 +75,11 @@
   const bar = document.createElement('aside');
   bar.className = 'article-share';
   bar.setAttribute('aria-label', 'Share this article');
-  bar.innerHTML = `<p class="article-share-label">Share this article</p><div class="article-share-actions">
-    <a class="article-share-btn is-linkedin" href="${linkedIn}" target="_blank" rel="noopener" data-share="linkedin">${icon.linkedin}<span>LinkedIn</span></a>
-    <a class="article-share-btn" href="${mail}" data-share="email">${icon.mail}<span>Email</span></a>
-    <button class="article-share-btn" type="button" data-share="copy_link">${icon.link}<span>Copy link</span></button>
-  </div><p class="article-share-status" role="status" aria-live="polite"></p>`;
+  bar.innerHTML = `<span class="article-share-label">Share</span><div class="article-share-actions">
+    <a class="article-share-btn" href="${linkedIn}" target="_blank" rel="noopener" data-share="linkedin" title="Share on LinkedIn">${icon.linkedin}<span class="visually-hidden">Share on LinkedIn</span></a>
+    <a class="article-share-btn" href="${mail}" data-share="email" title="Share by email">${icon.mail}<span class="visually-hidden">Share by email</span></a>
+    <button class="article-share-btn" type="button" data-share="copy_link" title="Copy link">${icon.link}<span class="visually-hidden">Copy link</span></button>
+  </div><span class="article-share-status" role="status" aria-live="polite"></span>`;
   body.append(bar);
   const status = bar.querySelector('.article-share-status');
   const track = method => { if (typeof window.gtag === 'function') window.gtag('event', 'share', { method, content_type: 'article', item_id: location.pathname }); };
