@@ -15,14 +15,13 @@ function build() {
  dialog.setAttribute('aria-labelledby','rtmDownloadTitle');
  const privacyHref = new URL('privacy/', document.querySelector('.nav-logo')?.href || (location.origin + '/')).href;
  dialog.innerHTML = `<button type="button" class="rtm-download-close" aria-label="Close download window">×</button>
- <p class="rtm-download-eyebrow">FREE ENGINEERING CASE</p><h2 id="rtmDownloadTitle">Less Chasing. Clearer Project Decisions.</h2>
- <p>See how RTM connects supplier replies, controlled changes and verification evidence, helping your team reduce cross-file checking and prepare for review. Includes a 10-page radar case study, a practical review checklist and Excel / CSV requirements references.</p>
+ <p class="rtm-download-eyebrow">FREE ENGINEERING CASE</p><h2 id="rtmDownloadTitle">From Tender Clause to Test Evidence, in One Radar Case.</h2>
+ <p>A 10-page case showing how RTM traces each requirement to its tender clause, keeps every supplier reply round and approved change on the record, and shows what evidence is still missing before review. Includes a review checklist and the case requirements in Excel and CSV.</p>
  <form id="rtmQuickDownloadForm"><label for="rtmDownloadEmail">Email address</label><input id="rtmDownloadEmail" type="email" name="email" autocomplete="email" required placeholder="you@company.com">
  <label class="rtm-download-consent"><input type="checkbox" name="rtm_follow_up_consent" value="yes"><span>Optional: send me occasional RTM updates and relevant engineering resources. I can unsubscribe at any time.</span></label>
  <input type="checkbox" name="botcheck" class="rtm-download-honey" tabindex="-1" aria-hidden="true">
- <p class="rtm-download-status" role="status" aria-live="polite"></p><button class="rtm-download-submit" type="submit">Get My Free Case Pack ↓</button>
- <p class="rtm-download-small">We use your email to process this resource request. No installation needed. Updates are optional. To withdraw your subscription, email <a href="mailto:xander@laseraegis.dev">xander@laseraegis.dev</a>. <a href="${privacyHref}">Privacy Policy</a>.</p></form>
- <div class="rtm-download-success" hidden><p>Your case pack is ready. Read the PDF, or download the complete pack with Excel and CSV references.</p><a class="rtm-download-submit rtm-download-pdf" href="${pdf}" target="_blank" rel="noopener">Read the Engineering Case (PDF) ↗</a><a class="rtm-download-demo" download href="${pack}">Download the Complete Pack (ZIP) ↓</a><p>Want to see the decision trail with your team?</p><a class="rtm-download-demo" data-product="RTM" data-request-type="demo" data-cta-id="download_success_demo" href="${new URL('request.html?product=RTM&request_type=demo&source_page=radar_download',base).href}">Book a Guided Demo ↗</a><p class="rtm-download-small">RTM updates are sent only if you opted in.</p></div>`;
+ <p class="rtm-download-status" role="status" aria-live="polite"></p><button class="rtm-download-submit" type="submit">Get My Free Case Pack ↓</button></form>
+ <div class="rtm-download-success" hidden><p>Your case pack is ready. Read the PDF, or download the complete pack with Excel and CSV references.</p><a class="rtm-download-submit rtm-download-pdf" href="${pdf}" target="_blank" rel="noopener">Read the Engineering Case (PDF) ↗</a><a class="rtm-download-demo" download href="${pack}">Download the Complete Pack (ZIP) ↓</a><p>Want to see the decision trail with your team?</p><a class="rtm-download-demo" data-product="RTM" data-request-type="demo" data-cta-id="download_success_demo" href="${new URL('request.html?product=RTM&request_type=demo&source_page=radar_download',base).href}">Book a Guided Demo ↗</a></div>`;
  document.body.append(dialog);
  const close = () => dialog.close();
  dialog.querySelector('.rtm-download-close').addEventListener('click',close);
@@ -38,7 +37,7 @@ function build() {
   const data=new FormData(form);
   data.set('rtm_follow_up_consent',form.elements.rtm_follow_up_consent.checked ? 'yes' : 'no');
   data.set('consent_text_version','rtm_optional_updates_20261021');
-  const fields={access_key:"10a9131d-dea9-4f06-bd17-fefb5ba3597a",subject:'RTM Radar Example — Download Request',from_name:'LaserAegis Website',product:'RTM',request_type:'resource',requested_resource:'radar_engineering_case_final_20261021',resource_name:'RTM Radar Engineering Case (PDF + Excel + CSV)',source_page:location.pathname,requested_at:new Date().toISOString()};
+  const fields={access_key:"9466b2ef-1b0f-4354-bedf-259da205cbf5",subject:'RTM Radar Example — Download Request',from_name:'LaserAegis Website',product:'RTM',request_type:'resource',requested_resource:'radar_engineering_case_final_20261021',resource_name:'RTM Radar Engineering Case (PDF + Excel + CSV)',source_page:location.pathname,requested_at:new Date().toISOString()};
   Object.entries({...fields,...window.LaserAegisAttribution?.fields()}).forEach(([k,v])=>data.set(k,v));
   try{
    const response=await fetch('https://api.web3forms.com/submit',{method:'POST',body:data,signal:AbortSignal.timeout(20000)});const result=await response.json();

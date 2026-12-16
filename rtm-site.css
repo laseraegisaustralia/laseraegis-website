@@ -296,3 +296,148 @@
 /* V4.10: task-based evaluation, without a fixed-price commitment. */
 .rtm-pilot-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style-position:inside;margin-top:30px}.rtm-pilot-steps li{padding:20px;border:1px solid #d2d7d0;border-radius:8px}.rtm-pilot-steps strong{font-family:var(--font-sans);font-size:16px}.rtm-site .rtm-pilot-steps p{font-size:15px;margin-top:12px}
 @media(max-width:760px){.rtm-pilot-steps{grid-template-columns:1fr;gap:14px}.rtm-hero .rtm-hero-copy{margin-bottom:0}.rtm-hero .rtm-action-note{font-size:13px;line-height:1.5}}
+/* Comparison table on the RTM overview (Dec 2026) */
+.rtm-compare{margin-top:48px;padding-top:48px;border-top:1px solid #d4d7d2}
+.rtm-compare-note{font-size:14px;color:var(--rtm-muted);margin-top:16px}
+.rtm-compare tbody th{background:transparent;text-align:left}
+/* What RTM solves: list with key-visual panel (Dec 2026). Type follows existing .rtm-site rules. */
+.rtm-solves{margin-top:30px}
+.rtm-solves-list{list-style:none;margin:0;padding:0}
+.rtm-solves-trigger{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:14px;width:100%;cursor:default}
+.rtm-solves-icon{flex:0 0 24px;color:#90671a;display:flex}
+.rtm-solves-icon svg{width:24px;height:24px;display:block}
+.rtm-site .rtm-solves-list h3{font-size:18px;line-height:1.35;font-weight:600;margin:0}
+.rtm-site .rtm-solves-list p{font-size:16px;line-height:1.65;color:#666c78;margin:0}
+.rtm-site .rtm-solves-list .rtm-solves-pain{font-size:14px;margin:8px 0 6px}
+.rtm-solves-body{padding-left:38px}
+.rtm-solves-panel{margin:0;border-radius:12px;overflow:hidden;padding:48px;background:#0b0e12 url("./assets/rtm/rtm-keyvisual-3200.webp") no-repeat;background-size:260%;background-position:12% 46%}
+.rtm-solves-panel img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 24px 48px -16px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.rtm-solves-panel figcaption{font:13px/1.6 var(--font-sans);color:#aab1ba;margin-top:16px}
+
+/* option 1: grid of six, wide panel below */
+.rtm-solves.is-grid .rtm-solves-list{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;border-top:1px solid #dededb}
+.rtm-solves.is-grid .rtm-solves-list li{padding:24px 0;border-bottom:1px solid #dededb}
+.rtm-solves.is-grid .rtm-solves-panel{margin-top:40px;padding:56px 12%;background-size:160%;background-position:30% 50%}
+
+/* option 2: one open at a time, panel switches screenshot */
+.rtm-solves.is-tabs{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.rtm-solves.is-tabs .rtm-solves-list{border-top:1px solid #dededb}
+.rtm-solves.is-tabs li{border-bottom:1px solid #dededb;padding:18px 0}
+.rtm-solves.is-tabs .rtm-solves-trigger{cursor:pointer}
+.rtm-solves.is-tabs .rtm-solves-trigger:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.rtm-solves.is-tabs li:not(.is-active) .rtm-solves-body{display:none}
+.rtm-solves.is-tabs li:not(.is-active) h3{color:#666c78;font-weight:500}
+.rtm-solves.is-tabs li:not(.is-active) .rtm-solves-icon{color:#9aa0a8}
+.rtm-solves.is-tabs .rtm-solves-panel{min-height:440px;display:flex;flex-direction:column;justify-content:center}
+
+/* Who RTM is for icons */
+.rtm-who-icon{display:block;color:#90671a;margin-bottom:14px}
+.rtm-who-icon svg{width:28px;height:28px;display:block}
+
+@media(max-width:1000px){
+  .rtm-solves.is-tabs{grid-template-columns:1fr;gap:28px}
+  .rtm-solves.is-grid .rtm-solves-list{grid-template-columns:1fr 1fr}
+  .rtm-solves-panel{background-image:url("./assets/rtm/rtm-keyvisual-1600.webp")}
+  .rtm-solves.is-tabs .rtm-solves-panel{min-height:0}
+}
+@media(max-width:760px){
+  .rtm-solves-panel{padding:20px}
+  .rtm-solves.is-grid .rtm-solves-panel{padding:20px}
+  .rtm-solves.is-grid .rtm-solves-list{grid-template-columns:1fr}
+  .rtm-site .rtm-solves-list p{font-size:15px}
+}
+/* Page margins aligned with the rest of the site (Dec 2026): 1100px content width, 48px minimum side margin, 24px on tablets and phones. */
+.rtm-wrap{width:min(1100px,calc(100% - 96px))}
+@media(min-width:1500px){.rtm-wrap{width:min(1100px,calc(100% - 96px))}}
+@media(max-width:900px){.rtm-wrap{width:calc(100% - 48px)}}
+/* Dec 2026 round 2 */
+.rtm-engineering{background:#0b0e12;color:#aab2bb;border-top:1px solid #1f252c;padding-block:72px}
+.rtm-engineering-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:72px;align-items:start}
+.rtm-engineering h2{color:#fff}
+.rtm-engineering .rtm-lede{color:#aab2bb}
+.rtm-engineering .rtm-experience-four{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px;margin-top:0;text-align:left}
+.rtm-engineering .rtm-experience-four>div{padding:0;border:0}
+.rtm-engineering .rtm-experience-grid strong{display:block;font-size:30px;font-weight:400;line-height:1.2;color:#fff}
+.rtm-engineering .rtm-experience-grid p{color:#9aa3ad;margin-top:10px}
+.rtm-solves-panel{padding:0;background:none;border-radius:0;overflow:visible}
+.rtm-solves.is-tabs .rtm-solves-panel{min-height:0}
+.rtm-solves-panel img{border-radius:0;box-shadow:none}
+.rtm-solves-panel figcaption{color:var(--rtm-muted,#5a626e)}
+.rtm-compare th:not(:first-child),.rtm-compare thead th{white-space:nowrap}
+.rtm-compare table{table-layout:auto}
+.rtm-compare thead th:nth-child(2){background:#c9952a;color:#0b0e12;font-weight:600}
+.rtm-compare tbody td:nth-child(2){background:#f7f0de;color:#202933}
+@media(max-width:1000px){.rtm-engineering-grid{grid-template-columns:1fr;gap:36px}.rtm-solves-panel{background:none}}
+@media(max-width:760px){.rtm-engineering{padding-block:44px}.rtm-engineering .rtm-experience-four{grid-template-columns:1fr 1fr;gap:28px 24px}.rtm-engineering .rtm-experience-grid strong{font-size:24px}}
+.rtm-compare thead th:first-child{width:24%}
+.rtm-compare thead th:nth-child(2){width:17%}
+.rtm-engineering .rtm-experience-grid strong{font-size:26px}
+/* Dec 2026 round 3: case, deployment, final CTA */
+#radar-case .rtm-case-promo{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;margin-top:0}
+#radar-case .rtm-resource-cover{max-width:360px;margin:0}
+#radar-case .rtm-resource-cover img{border:1px solid #d4d2ca}
+#radar-case h2{margin:0 0 20px}
+#radar-case .rtm-actions{margin-top:28px}
+.rtm-deploy .rtm-split{grid-template-columns:1fr 1fr;gap:64px;margin-top:8px}
+.rtm-deploy .rtm-split h3{margin:0 0 12px}
+.rtm-faq-block{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:64px;margin-top:72px;align-items:start}
+.rtm-faq-block h2{margin:0}
+.rtm-faq-block .rtm-overview-faq{margin-top:0;max-width:none;border-top:1px solid #20262d}
+.rtm-faq-block summary{list-style:none;position:relative;padding-right:44px}
+.rtm-faq-block summary::-webkit-details-marker{display:none}
+.rtm-faq-block summary::after{content:'+';position:absolute;right:4px;top:50%;transform:translateY(-50%);font:300 26px/1 var(--font-sans);color:#5a626e}
+.rtm-faq-block details[open] summary::after{content:'−'}
+.rtm-site .rtm-final-cta{background:#0b0e12;padding-block:80px}
+.rtm-final-cta h2{color:#fff;max-width:620px}
+.rtm-final-cta .rtm-eyebrow{color:#d8ac50}
+.rtm-site .rtm-final-cta .rtm-lede{color:#aab2bb;max-width:720px}
+.rtm-final-cta .rtm-actions{margin-top:32px}
+@media(max-width:1000px){.rtm-faq-block{grid-template-columns:1fr;gap:24px;margin-top:56px}}
+@media(max-width:760px){#radar-case .rtm-case-promo{grid-template-columns:1fr;gap:32px}#radar-case .rtm-resource-cover{max-width:240px}.rtm-deploy .rtm-split{grid-template-columns:1fr;gap:32px}.rtm-site .rtm-final-cta{padding-block:52px}}
+.rtm-site .rtm-final-cta h2{font-size:32px;line-height:1.3;margin:0 0 20px}
+@media(max-width:760px){.rtm-site .rtm-final-cta h2{font-size:27px}}
+/* Dec 2026 round 4 */
+.rtm-site #radar-case{padding-block:56px}
+#radar-case .rtm-case-promo{grid-template-columns:200px minmax(0,1fr);gap:56px}
+#radar-case .rtm-resource-cover{max-width:200px}
+#radar-case h2{margin:0 0 14px}
+#radar-case .rtm-actions{margin-top:22px}
+.rtm-site .rtm-final-cta{padding-block:48px}
+.rtm-site .rtm-final-cta h2{font-size:27px;margin-bottom:12px}
+.rtm-final-cta .rtm-actions{margin-top:22px}
+.rtm-who{background:#fff}
+.rtm-who .rtm-who-card{background:#f3f4f5;border:0;border-radius:10px;box-shadow:none}
+.rtm-who .rtm-who-card:hover{transform:none;box-shadow:none}
+.rtm-who .rtm-who-card>div{padding:26px 24px 28px}
+.rtm-who .rtm-who-icon{color:#5f6670}
+.rtm-site p.rtm-price{font-family:var(--font-serif);font-size:30px;line-height:1.2;color:#202933;margin:4px 0 12px}
+.rtm-price span{font-family:var(--font-sans);font-size:14px;color:#5a626e}
+.rtm-price span:first-child{display:block;margin-bottom:4px}
+@media(max-width:760px){.rtm-site #radar-case{padding-block:40px}#radar-case .rtm-case-promo{grid-template-columns:1fr;gap:24px}#radar-case .rtm-resource-cover{max-width:170px}.rtm-site .rtm-final-cta{padding-block:36px}.rtm-site .rtm-final-cta h2{font-size:24px}}
+/* Dec 2026 round 5: one grey, one dark */
+.rtm-soft,.rtm-case-light{background:#f3f4f5}
+.rtm-dark,.rtm-how{background:#0b0e12}
+.rtm-step-icon{background:#0b0e12}
+.rtm-who .rtm-who-card{background:#f3f4f5}
+.rtm-site .rtm-compare th,.rtm-site .rtm-compare td{border-color:#e3e5e8}
+.rtm-site .rtm-compare thead th,.rtm-compare thead th:nth-child(2){background:#f3f4f5;color:#202933;font-weight:600}
+.rtm-compare tbody td:nth-child(2){background:#f3f4f5;color:#202933}
+.rtm-faq-block .rtm-overview-faq{border-top-color:#c9ccd0}
+.rtm-site .rtm-faq-block summary{font-size:17px;padding-block:18px}
+.rtm-site .rtm-faq-block details p{font-size:15px}
+.rtm-site .rtm-final-cta h2{max-width:none}
+.rtm-price-block{margin-top:36px;padding-top:28px;border-top:1px solid #e3e5e8}
+.rtm-price-block p:last-child{margin:0;color:#5a626e}
+.rtm-site .rtm-price-block p.rtm-price{font-size:34px}
+.rtm-pilot-steps{list-style:none;padding:0;counter-reset:s;margin-top:40px}
+.rtm-pilot-steps li{border:0;border-radius:10px;background:#f3f4f5;padding:24px;counter-increment:s}
+.rtm-pilot-steps strong::before{content:counter(s) ". "}
+@media(max-width:760px){.rtm-site .rtm-faq-block summary{font-size:16px}.rtm-site .rtm-final-cta h2 br{display:none}}
+/* Dec 2026: four-column comparison */
+.rtm-compare thead th:first-child{width:22%}
+.rtm-compare thead th:nth-child(2){width:36%}
+.rtm-compare thead th:nth-child(3),.rtm-compare thead th:nth-child(4){width:21%}
+.rtm-compare tbody td:nth-child(2){color:#202933}
+
+/* Pricing deployment copy uses a single readable column now that the diagram is removed. */
+#deployment .rtm-split{grid-template-columns:minmax(0,1fr);max-width:900px}

@@ -24,7 +24,7 @@ a{text-decoration:none;color:inherit}
 .label{font-family:var(--font-sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .gold-rule{width:40px;height:2px;background:var(--gold);margin-bottom:24px}
 .hero{position:relative;min-height:580px;background:var(--bg-dark);overflow:hidden;display:flex;align-items:center}
-.hero-bg{position:absolute;inset:0;background-image:url('images/hero-bg.jpeg');background-size:cover;background-position:center 30%;opacity:.25}
+.hero-bg{position:absolute;inset:0;background-image:url('images/hero-bg-v2.jpeg');background-size:cover;background-position:center 30%;opacity:.25}
 .hero-content{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:90px 48px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;width:100%}
 .hero-left h1{font-size:52px;font-weight:700;color:var(--text-white);line-height:1.08;margin-bottom:14px;white-space:nowrap}
 .hero-left .hero-subtitle{font-family:var(--font-sans);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:36px;white-space:nowrap}
