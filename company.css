@@ -234,3 +234,28 @@ body p.label{font-family:var(--font-sans);font-size:11px;line-height:1.5;letter-
 .cap-hero::before{content:"";position:absolute;top:0;right:0;bottom:0;width:min(55%,860px);background:url("images/about-rf-pcb.webp") center/cover no-repeat;opacity:.6;filter:saturate(.85) brightness(.9);z-index:-2}
 .cap-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0e12 0%,#0b0e12 42%,rgba(11,14,18,.8) 62%,rgba(11,14,18,.45) 100%);z-index:-1}
 @media(max-width:900px){.cap-hero::before{width:100%;opacity:.3}.cap-hero::after{background:linear-gradient(180deg,rgba(11,14,18,.8) 0%,rgba(11,14,18,.9) 100%)}}
+/* Dec 2026: one table and panel language across the site
+   light sections: grey header, thin grey rules, sans text (as the RTM comparison table)
+   dark sections: the same structure with a dark tint, no gold header */
+.trust-soft{background:#f3f4f5}
+.verification-grid{gap:20px}
+.verification-grid article{border-top:0;background:#fff;border-radius:10px;padding:28px 26px 30px}
+.trust-section:not(.trust-soft) .verification-grid article{background:#f3f4f5}
+.verification-grid h3{font-size:21px}
+.compare-table{font:15px/1.6 var(--font-sans);border:1px solid #e3e5e8}
+.compare-table th,.compare-table td{border:1px solid #e3e5e8;padding:15px 20px}
+.compare-table thead th{background:#f3f4f5;color:#202933;font-weight:600;border-bottom:1px solid #e3e5e8}
+.compare-table tbody th{color:#202933;font-weight:600}
+.compare-table tbody td{color:#3a424d}
+.range-inner h2{font-family:var(--font-serif);font-size:32px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1.25;margin-bottom:32px}
+.range-table{font:15px/1.55 var(--font-sans);border:1px solid rgba(255,255,255,.12)}
+.range-table thead tr{background:rgba(255,255,255,.07)}
+.range-table thead th{font:600 14px/1.4 var(--font-sans);letter-spacing:0;text-transform:none;color:#fff;padding:15px 18px;border-bottom:1px solid rgba(255,255,255,.12)}
+.range-table .table-header-row td{background:rgba(255,255,255,.07);color:#fff;font:600 15px/1.4 var(--font-sans);text-align:left;padding:15px 18px}
+.range-table tbody tr{border-bottom:1px solid rgba(255,255,255,.1)}
+.range-table tbody td{padding:14px 18px;color:rgba(255,255,255,.82)}
+.range-table tbody td:first-child{color:#fff;font-weight:500}
+.range-table a{color:#e4bb68;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(228,187,104,.45)}
+.range-table a:hover{text-decoration-color:#e4bb68}
+@media(max-width:760px){.range-inner h2{font-size:26px;margin-bottom:24px}.range-table{font-size:13px}.range-table thead th,.range-table tbody td{padding:10px 12px}.compare-table th,.compare-table td{padding:12px 14px}}
+.trust-soft .traceability-note{background:#fff;border-radius:10px}
